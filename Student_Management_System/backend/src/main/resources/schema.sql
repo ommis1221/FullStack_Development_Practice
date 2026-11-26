@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS public.students (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name TEXT NOT NULL,
+    email TEXT NOT NULL,
+    course TEXT
+);

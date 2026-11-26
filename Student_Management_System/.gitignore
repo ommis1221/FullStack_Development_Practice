@@ -1,0 +1,14 @@
+target/
+node_modules/
+dist/
+.idea/
+.metadata/
+.vscode/
+*.iml
+.env
+.env.*
+!.env.example
+pgpass.conf
+*.log
+Thumbs.db
+.DS_Store

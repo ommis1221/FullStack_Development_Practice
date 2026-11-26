@@ -1,0 +1,84 @@
+.directory {
+  padding: clamp(1.5rem, 6vw, 4rem);
+  border: 1px solid #d3dad1;
+  border-top: 0;
+  border-radius: 0 0 1.25rem 1.25rem;
+  background: #fdfdf8;
+}
+.directory h2 {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1.2;
+}
+.directory p { margin: .75rem 0 0; color: #4d6359; line-height: 1.5; }
+
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.student-field { display: grid; gap: .45rem; }
+.student-field-wide, .student-form-footer { grid-column: 1 / -1; }
+.student-field label { font-weight: 600; }
+.student-field label span { color: #4d6359; font-weight: 400; }
+
+.student-field input {
+  width: 100%;
+  min-height: 2.8rem;
+  padding: .65rem .85rem;
+  border: 1px solid #85978d;
+  border-radius: .4rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.student-form :is(input, button):focus-visible,
+.student-list :is(button, .student-table-wrapper):focus-visible {
+  outline: 3px solid #336653;
+  outline-offset: 3px;
+}
+
+.student-form-footer { border-top: 1px solid #d3dad1; padding-top: 1.25rem; }
+.student-form-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.student-form-actions button, .student-list-header button {
+  min-height: 2.8rem;
+  padding: .6rem 1.15rem;
+  border: 1px solid #193d36;
+  border-radius: .4rem;
+  background: #193d36;
+  color: #fff;
+  cursor: pointer;
+}
+
+.student-form-actions button[type='reset'] { background: transparent; color: #193d36; }
+.student-form-actions button[type='submit']:hover:enabled { background: #30584c; }
+.student-form-actions button[type='reset']:hover:enabled { background: #eaf0e9; }
+.student-form-actions button:disabled { opacity: .65; cursor: wait; }
+.student-form-footer p:empty { margin: 0; }
+
+.student-list {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d3dad1;
+}
+
+.student-list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.student-list-header button:hover { background: #30584c; }
+.student-table-wrapper { overflow-x: auto; margin-top: 1rem; }
+.student-table { width: 100%; border-collapse: collapse; text-align: left; }
+.student-table :is(th, td) { padding: .75rem; border-bottom: 1px solid #d3dad1; }
+.student-table th { background: #eaf0e9; }
+
+@media (max-width: 38rem) {
+  .student-form { grid-template-columns: 1fr; }
+}

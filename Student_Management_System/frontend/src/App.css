@@ -1,0 +1,51 @@
+.workspace {
+  width: min(58rem, calc(100% - 2rem));
+  margin: clamp(2rem, 8vh, 6rem) auto;
+}
+
+.masthead {
+  padding: clamp(1.5rem, 6vw, 4rem);
+  color: #fffdf4;
+  background: #193d36;
+  border-radius: 1.25rem 1.25rem 0 0;
+}
+
+h1, h2 {
+  font-family: Baskervville, Georgia, serif;
+  font-weight: 500;
+}
+
+h1 {
+  max-width: 14ch;
+  margin: 0 0 2rem;
+  font-size: clamp(2.5rem, 7vw, 4.75rem);
+  line-height: 1.04;
+  letter-spacing: -.04em;
+}
+
+.connection, .connection-label {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+
+.connection { flex-wrap: wrap; gap: .75rem 1.5rem; }
+.connection-label::before {
+  content: '';
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  background: #d2d6d2;
+}
+.connection-label[data-status='online']::before { background: #aee2a3; }
+.connection-label[data-status='offline']::before { background: #ffbf87; }
+.connection button {
+  padding: .4rem .7rem;
+  border: 1px solid #94aaa0;
+  border-radius: .4rem;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.connection button:hover:enabled { background: #30584c; }
+.connection button:disabled { opacity: .7; cursor: wait; }
