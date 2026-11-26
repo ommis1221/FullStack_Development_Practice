@@ -27,10 +27,10 @@ export function getCourse(id) {
 }
 
 export function saveCourse(course, id) {
-  return requestCourse(id === null ? coursesUrl : `${coursesUrl}/${id}`, {
-    method: id === null ? 'POST' : 'PUT',
+  return requestCourse(coursesUrl, {
+    method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(course),
+    body: JSON.stringify({ ...course, id }),
   })
 }
 

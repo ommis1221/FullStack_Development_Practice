@@ -2,11 +2,13 @@ package com.example.studentmanagement.dto;
 
 import com.example.studentmanagement.entity.Course;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
 import lombok.Data;
 
 @Data
 public class CourseDto {
+    @Positive
     private Long id;
 
     @NotBlank
